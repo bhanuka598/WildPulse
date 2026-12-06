@@ -19,7 +19,10 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -31,7 +34,8 @@
         {
           "locationWhenInUsePermission": "WildPulse uses your location while this screen is open to show your position relative to an assigned wildlife alert."
         }
-      ]
+      ],
+      "expo-status-bar"
     ]
   }
 }
